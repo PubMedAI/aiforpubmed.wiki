@@ -18,4 +18,9 @@ When you enter a query or phrase (such as â€œMitochondrial dysfunction analysisâ
 **AI Research Co-Pilo**t: Also based on the 20 papers, this summarizes them into a mini-review, giving you a quick overview of the key insights from each paper. You can directly access the links to these 20 papers.
 **Literature List**: Apart from the first 20 papers, you can continue scrolling to view more related articles from the PubMed database. Each article comes with four commonly used citation formats that you can easily copy.
 
+**How is the Literature List ranked?**
+
+When there are no time or research-type constraints, we prioritize extracting the most recent studies from the PubMed database in chronological order.
+
+
 You can watch our YouTube vedio for more information:https://youtu.be/KZxKmUbhGXY
