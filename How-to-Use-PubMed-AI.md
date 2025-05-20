@@ -10,15 +10,12 @@ You can use us to find high quality articles to answer a specific question, or i
 
 If you encounter inaccurate or irrelevant results, please review how your query is phrased.
 
-** We recommend using the following types of search strategies:**
+**We recommend using the following types of search strategies:**
 - Keyword searching
 - Two concepts connected by "and"
 - An open-ended phrase
 - A focus on the appropriate subject matter — Keep in mind that PubMedAI is built solely on the PubMed database. Topics unrelated to biomedical and life sciences may not yield results.
 
-**When using PubMedAI, here are two basic tips:**
-- Focus on topics that might be covered in academic research papers.
-- Input your queries as specific noun phrases.
  In short, PubMedAI saves you time by skipping over tasks like MeSH search and advanced filtering (e.g., year, journal, or paper type) in PubMed, providing you with a literature review upfront.
 
 **Best Practices for Search Queries**
