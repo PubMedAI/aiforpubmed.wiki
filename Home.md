@@ -14,6 +14,6 @@ You can talk to them directly to ask about the literature or other questions rel
 You are able to check other Wiki pages for more information.
 
 You can also join our Facebook group or Discord to communicate with researchers from all over the world or give us valuable comments on our products!
-Facebook Group: https://www.facebook.com/share/g/15aHuG2GUM/
+Facebook Group: https://www.facebook.com/groups/pubmedai
 Discord: https://discord.gg/mqrEqKpWb5
 
