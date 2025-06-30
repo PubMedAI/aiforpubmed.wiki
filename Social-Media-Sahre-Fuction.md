@@ -1,6 +1,6 @@
 # Social Media Sharing Function (v0.3.4)
 
-Starting from version **0.3.5**, PubMed.ai introduces an integrated social sharing feature, allowing you to conveniently share your search results and summaries on multiple platforms with a single click.
+Starting from version **0.3.4**, PubMed.ai introduces an integrated social sharing feature, allowing you to conveniently share your search results and summaries on multiple platforms with a single click.
 
 ## 🌐 Supported Platforms
 
